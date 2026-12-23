@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radar FIIs | Análise de Fundos Imobiliários</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container-header">
+            <div class="logo">
+                <h1>Radar <span>FIIs</span></h1>
+            </div>
+            <nav class="menu-principal">
+                <ul>
+                    <li><a href="index.html" class="active">Início</a></li>
+                    <li><a href="FIIs">FIIs</a></li>
+                    <li><a href="analises">Análises</a></li>
+                    <li><a href="carteira">Carteira</a></li>
+                    <li><a href="dividendos">Dividendos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <section class="boas-vindas">
+            <h2>Visão Geral do mercado de FIIs</h2>
+            <p>Acompanhe os indicadores do mercado de fundos imobiliários e faça suas análises.</p>
+        </section>
+
+        <!-- indicadores principais -->
+        <section class="indicadores" id="indicadores">
+
+            <!-- Card: quantidade de FIIs listados -->
+            <div class="card-indicador">
+                <h3>FIIs listados</h3>
+                <p>-</p>
+            </div>
+
+            <!-- Card: Indice IFIX -->
+            <div class="card-indicador">
+                <h3>Índice IFIX</h3>
+                <p>-</p>
+            </div>
+
+            <!-- Card: Dividend Yield -->
+            <div class="card-indicador">
+                <h3>Dividend Yield médio</h3>
+                <p>-</p>
+            </div>
+
+            <!-- Card: Volume negociado -->
+            <div class="card-indicador">
+                <h3>Volume negociado</h3>
+                <p>-</p>
+            </div>
+        </section>
+
+        <!-- Area de analise dos fundos imobiliários -->
+        <section class="analise-fiis" id="analise-fiis">
+            <div class="titulo-secao">
+                <h2>Análise de fundos imobiliários</h2>
+                <p>Consulte e acompanhe os principais fundos do mercado.</p>
+            </div>
+
+            <div class="barra-pesquisa">
+                <input type="text" id="pesquisa-fii" placeholder="Digite o nome ou código do FII">
+                <button id="btnPesquisa">Pesquisar</button>
+            </div>
+
+            <div class="resultado-fiis" id="resultadoFiis">
+                <div class="titulo-resultados">
+                    <h3>Fundos encontrados</h3>
+                    <p>Os resultados da pesquisa serão exibidos aqui.</p>
+                </div>
+
+                <div class="lista-fiis" id="listaFiis">
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="assets/js/script.js" defer></script>
+</body>
+
+</html>

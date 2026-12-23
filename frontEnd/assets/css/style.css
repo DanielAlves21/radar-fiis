@@ -1,0 +1,232 @@
+:root {
+    --cor-fundo: #171d20;
+    --cor-container: #252a2e;
+    --cor-verde: #008f6b;
+    --cor-destaque: #00b386;
+    --cor-texto: #ffffff;
+    --cor-texto-secundario: #a0adb5;
+    --cor-borda: #303b3b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: 'Arial', sans-serif;
+}
+
+/*Cabeçalho*/
+
+header {
+    background-color: var(--cor-container);
+    border-bottom: 1px solid var(--cor-borda);
+    padding: 20px 5%;
+}
+
+.container-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--cor-destaque);
+}
+
+/*menu de navegação do sistema */
+
+.menu-principal ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.menu-principal a {
+    color: var(--cor-texto-secundario);
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.menu-principal a:hover,
+.menu-principal a:active {
+    color: var(--cor-destaque);
+}
+
+/* dashboard */
+
+.boas-vindas {
+    margin: 40px 5%;
+}
+
+.boas-vindas h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.boas-vindas p {
+    font-size: 15px;
+    color: var(--cor-texto-secundario);
+}
+
+.indicadores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px 5% 40px;
+}
+
+.card-indicador {
+    background-color: var(--cor-container);
+    border: 1px solid var(--cor-borda);
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card-indicador:hover {
+    transform: translateY(-3px);
+    border-color: var(--cor-verde);
+}
+
+.card-indicador h3 {
+    color: var(--cor-texto-secundario);
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.card-indicador p {
+    color: var(--cor-texto);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.analise-fiis {
+    padding: 20px 5% 40px;
+}
+
+.titulo-secao {
+    margin-bottom: 25px;
+}
+
+.titulo-secao h2 {
+    font-size: 22px;
+    color: var(--cor-texto);
+    margin-bottom: 10px;
+}
+
+.titulo-secao p {
+    font-size: 14px;
+    color: var(--cor-texto-secundario);
+}
+
+.barra-pesquisa {
+    display: flex;
+}
+
+.barra-pesquisa input {
+    flex: 1;
+    padding: 13px 16px;
+    font-size: 14px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px 0 0 6px;
+    background-color: var(--cor-container);
+    color: var(--cor-texto);
+    outline: none;
+}
+
+.barra-pesquisa input::placeholder {
+    color: var(--cor-texto-secundario);
+}
+
+.barra-pesquisa input:focus {
+    border-color: var(--cor-verde);
+}
+
+.barra-pesquisa button {
+    padding: 13px 24px;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    background-color: var(--cor-verde);
+    font-size: 14px;
+    cursor: pointer;
+    color: var(--cor-texto);
+    transition: 0.3s;
+}
+
+.barra-pesquisa button:hover {
+    background-color: var(--cor-destaque);
+}
+
+.resultado-fiis {
+    margin-top: 35px;
+}
+
+.titulo-resultados {
+    margin-bottom: 20px;
+}
+
+.titulo-resultados h3 {
+    font-size: 18px;
+    color: var(--cor-texto);
+    margin-bottom: 8px;
+
+}
+
+.titulo-resultados p {
+    font-size: 14px;
+    color: var(--cor-texto-secundario);
+}
+
+.lista-fiis {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/*Responsividade pelo tamanho de tela*/
+@media (max-width: 900px) {
+    .indicadores{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .container-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu-principal ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .barra-pesquisa {
+        flex-direction: column;
+    }
+
+    .barra-pesquisa button {
+        width: 100%;
+    }
+
+    .indicadores{
+        grid-template-columns: 1fr;
+    }
+
+    .lista-fiis{
+        grid-template-columns: 1fr;
+    }
+}
